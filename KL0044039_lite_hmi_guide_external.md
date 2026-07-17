@@ -82,7 +82,8 @@ Maxwell Lite has 5 keys, numbered from 1 to 5 in the image below.
 Depending on whether a simple button press or a long-press, different
 functions will be triggered, according to the table below.
 
-> <img src="./images/image1.png"
+[alt text](conversormd/images/image1.png)
+
 > style="width:3.73819in;height:2.35652in" />
 
 <table>
@@ -166,10 +167,8 @@ As for the Defog routine, this mode is intended to remove fog or
 condensation from the windshield and windows, improving visibility for
 the driver.
 
-When activated (long press on <img src="./images/image1.png"
-style="width:0.54478in;height:0.33552in" /> button while staying in CBN
-zone - indicated as “PSG” on the screen <img src="./images/image8.jpeg"
-style="width:0.43284in;height:0.3419in" />), the system performs the
+When activated (long press on ![alt text](image1.png) button while staying in CBN
+zone - indicated as “PSG” on the screen ![alt text](image8.jpeg)), the system performs the
 following actions:
 
 - If the **compressor** is turned **ON**, the driver’s cabin’s solenoid
@@ -194,10 +193,8 @@ In the case of the Reheat routine, this mode is used mainly for the
 passenger zones, to reduce humidity without significant changes in
 temperature.
 
-When activated (long press on <img src="./images/image1.png"
-style="width:0.54478in;height:0.33552in" /> button while staying in PSG
-zone - indicated as “PSG” on the screen
-<img src="./images/image9.jpeg" style="width:0.5in;height:0.31242in" />):
+When activated (long press on ![alt text](image1-1.png) button while staying in PSG
+zone - indicated as “PSG” on the screen ![alt text](image9.jpeg):
 
 - Both **cooling** (compressor and condenser fan) and **heating** (hot
   water valve) circuits are enabled simultaneously.
@@ -224,13 +221,11 @@ The system will turn off except for the fans, which will start spinning
 in the opposite sense for 30 seconds, and the screen will show the
 following message:
 
-<img src="./images/image10.jpeg"
-style="width:1.61867in;height:1.61032in" />
+![alt text](image10.jpeg)
 
 ## LEDs
 
-<img src="./images/image1.png"
-style="width:3.73819in;height:2.35652in" />
+![alt text](image1-2.png)
 
 | **Number** | **Meaning** |
 |:--:|----|
@@ -246,23 +241,20 @@ exhibited for 30 seconds, or until receiving a message from Maxwell Core
 for change to another screen. After 30 seconds and still no message
 received, the product will display the communication failure screen.
 
-> <img src="./images/image11.png" style="width:1.16832in;height:1.19625in"
-> alt="Imagen de la pantalla de un celular con letras El contenido generado por IA puede ser incorrecto." /><img src="./images/image12.png" style="width:3.74016in;height:2.2791in"
-> alt="Interfaz de usuario gráfica, Aplicación El contenido generado por IA puede ser incorrecto." />
+![alt text](image11.png)
+![alt text](image12.png)
 
 ## Ventilation settings
 
 If the ventilation mode selected is **AUTO**, the display will indicate
-<img src="./images/image13.png"
-style="width:0.96065in;height:0.23228in" />.
+![alt text](image13.png)
 
 If the ventilation mode selected is **MANUAL**, the display will turn
-off <img src="./images/image13.png"
-style="width:0.95869in;height:0.23228in" />
+off ![alt text](image13.png)
 
 in the location shown in the figure below:
 
-![](./images/image130.png) ![](./images/image150.png)
+![alt text](image130.png) ![alt text](image150.png)
 
 > AUTO mode MANUAL mode
 
@@ -276,9 +268,9 @@ ventilation speed levels.
 The ventilation bar color changes according to the status of the A/C
 function, as shown in the images below:
 
-![](./images/image151.png) ![](./images/image190.png)
+![alt text](image151.png) ![alt text](image190.png)
 
-![](./images/image23.png) ![](./images/image27.png)
+![alt text](image23.png) ![alt text](image27.png)
 
 ***Observation:*** The set of speed levels can vary on each project.
 
@@ -287,8 +279,7 @@ function, as shown in the images below:
 While on the main screen, you can interact with the Up and Down keys.
 The temperature will be Celsius or Fahrenheit degrees (0 to 99).
 
-<img src="./images/image1.png" style="width:3.73819in;height:2.35652in"
-alt="Interfaz de usuario gráfica, Aplicación El contenido generado por IA puede ser incorrecto." />
+![alt text](image1-3.png)
 
 ## Air distribution and air circulation
 
@@ -299,44 +290,31 @@ air direction will not be indicated.
 
 | **Image** | **Meaning** |
 |:--:|:--:|
-| <img src="./images/image29.png" style="width:0.3937in;height:0.3937in" /> | AUTO air direction |
-| <img src="./images/image30.png" style="width:0.3937in;height:0.3937in" /> | UP air direction |
-| <img src="./images/image31.png" style="width:0.3937in;height:0.3937in" /> | CENTER air direction |
-| <img src="./images/image32.png" style="width:0.3937in;height:0.3937in" /> | LOW air direction |
-| <img src="./images/image33.png" style="width:0.3937in;height:0.3937in" /> | No air direction |
+| ![alt text](image29.png) | AUTO air direction |
+| ![alt text](image30.png) | UP air direction |
+| ![alt text](image31.png) | CENTER air direction |
+| ![alt text](image32.png) | LOW air direction |
+| ![alt text](image33.png) | No air direction |
 
 Holding this button down will cycle the Maxwell Lite through the
 following air circulation modes: recirculation (the air flap is always
 closed), fresh air (the air flap is always open), and automatic (opens
 and closes periodically according to a time and duty cycle). The icon
 displayed will alternate between an "A"
-<img src="./images/image12.png" style="width:0.21111in;height:0.20903in"
-alt="Interfaz de usuario gráfica, Aplicación El contenido generado por IA puede ser incorrecto." />,
+![alt text](image12-1.png)
 the active recirculation icon
-<img src="./images/image1.png" style="width:0.24104in;height:0.20298in"
-alt="Interfaz de usuario gráfica, Aplicación El contenido generado por IA puede ser incorrecto." />,
+![alt text](image1-4.png)
 and the fresh air icon
-<img src="./images/image1.png" style="width:0.18552in;height:0.21864in"
-alt="Interfaz de usuario gráfica, Aplicación El contenido generado por IA puede ser incorrecto." />.
+![alt text](image1-5.png)
 
-<img src="./images/image12.png" style="width:3.74016in;height:2.2791in"
-alt="Interfaz de usuario gráfica, Aplicación El contenido generado por IA puede ser incorrecto." />
+![alt text](image12-2.png)
 
 ## Menu navigation
 
-To access the menu, long-press the key
-<img src="./images/image2.png" style="width:0.30654in;height:0.23228in"
-alt="Icono El contenido generado por IA puede ser incorrecto." /> for 3
-seconds, while navigating is done by using the keys
-<img src="./images/image2.png" style="width:0.30654in;height:0.23228in"
-alt="Icono El contenido generado por IA puede ser incorrecto." /> and
-<img src="./images/image3.png" style="width:0.30654in;height:0.23228in"
-alt="Icono El contenido generado por IA puede ser incorrecto." />, the
-selection is done using the AC button
-<img src="./images/image34.png" style="width:0.27095in;height:0.27559in"
-alt="Texto, Icono El contenido generado por IA puede ser incorrecto." />.
-If nothing is selected, the menu has a 15 second timeout to return to
-main screen.
+To access the menu, long-press the key ![alt text](image2-1.png) for 3 seconds,
+while navigating is done by using the keys ![alt text](image2-2.png) and 
+![alt text](image3.png), the selection is done using the AC button ![alt text](image34.png).
+If nothing is selected, the menu has a 15 second timeout to return to main screen.
 
 Currently, Maxwell Lite has the following options: Parameters, Signal,
 GNSS, Errors and Serial Number.
@@ -346,15 +324,11 @@ GNSS, Errors and Serial Number.
 For the parameters, Maxwell Lite allows to set backlight, both for day
 and night.
 
-<img src="./images/image35.png" style="width:1.37566in;height:1.375in"
-alt="Interfaz de usuario gráfica, Aplicación El contenido generado por IA puede ser incorrecto." />
-<img src="./images/image36.png" style="width:1.37566in;height:1.375in"
-alt="Interfaz de usuario gráfica, Aplicación El contenido generado por IA puede ser incorrecto." />
+![alt text](image35.png)
+![alt text](image36.png)
 
-<img src="./images/image37.png" style="width:1.37566in;height:1.375in"
-alt="Interfaz de usuario gráfica, Aplicación El contenido generado por IA puede ser incorrecto." />
-<img src="./images/image38.png" style="width:1.37566in;height:1.375in"
-alt="Interfaz de usuario gráfica, Aplicación El contenido generado por IA puede ser incorrecto." />
+![alt text](image37.png)
+![alt text](image38.png)
 
 ### Signal and GNSS
 
@@ -363,21 +337,15 @@ which is the basis for telemetry services. Same case for the GNSS
 option, it shows the strength of the signal to calculate geolocation.
 Both options range from 0 to 3.
 
-<img src="./images/image39.png" style="width:1.375in;height:1.375in"
-alt="Icono El contenido generado por IA puede ser incorrecto." />
-<img src="./images/image40.png" style="width:1.375in;height:1.375in"
-alt="Imagen que contiene Interfaz de usuario gráfica El contenido generado por IA puede ser incorrecto." />
-<img src="./images/image41.png" style="width:1.375in;height:1.375in" />
-<img src="./images/image42.png" style="width:1.375in;height:1.375in"
-alt="Imagen de la pantalla de un celular con letras El contenido generado por IA puede ser incorrecto." />
+![alt text](image39.png)
+![alt text](image40.png)
+![alt text](image41.png)
+![alt text](image42.png)
 
-<img src="./images/image43.png" style="width:1.37566in;height:1.375in"
-alt="Icono El contenido generado por IA puede ser incorrecto." />
-<img src="./images/image44.png" style="width:1.37566in;height:1.375in"
-alt="Imagen que contiene Interfaz de usuario gráfica El contenido generado por IA puede ser incorrecto." />
-<img src="./images/image45.png" style="width:1.37566in;height:1.375in" />
-<img src="./images/image46.png" style="width:1.37566in;height:1.375in"
-alt="Imagen que contiene Interfaz de usuario gráfica El contenido generado por IA puede ser incorrecto." />
+![alt text](image43.png)
+![alt text](image44.png)
+![alt text](image45.png)
+![alt text](image46.png)
 
 ### Errors
 
@@ -395,10 +363,8 @@ Maxwell Lite is interrupted. The error code table is presented along
 with the table of pop-up message types. Also, an LED will turn on when
 an error is detected (the one above the AC status LED).
 
-<img src="./images/image47.png" style="width:1.2571in;height:1.2571in"
-alt="Imagen de la pantalla de un celular con texto e imagen El contenido generado por IA puede ser incorrecto." />
-<img src="./images/image48.png" style="width:1.2875in;height:1.25591in"
-alt="Imagen de la pantalla de un celular con texto e imagen El contenido generado por IA puede ser incorrecto." />
+![alt text](image47.png)
+![alt text](image48.png)
 
 By Safe Mode, it is referred to a state where both the compressor and
 condenser fans are disabled, since the safety conditions are not given
@@ -412,8 +378,7 @@ sensor failure and keep operating normally.
 By entering the menu, it can be accessed to a errors menu, which will
 have the following screen format:
 
-<img src="./images/image49.png" style="width:2.53913in;height:2.38043in"
-alt="Tabla El contenido generado por IA puede ser incorrecto." />
+![alt text](image49.png)
 
 Where the left column will represent the error ID associated to that
 component, and the right column will indicate the component ID defined
@@ -427,9 +392,7 @@ issue regarding the external temperature, be it a disconnection, the HMI
 error menu will show the “1A” code in the left column as the error ID,
 and the “0B” code in the right column, as the component ID.
 
-<img src="./images/image50.png"
-style="width:1.27616in;height:1.55208in" /><img src="./images/image51.png"
-style="width:4.42961in;height:0.85634in" />
+![alt text](image50.png)
 
 ### Serial number
 
@@ -438,7 +401,5 @@ from A to F, as received from the controller, named Maxwell Core. If no
 data is sent with the serial number, the panel will indicate all as
 zero.
 
-<img src="./images/image52.png" style="width:1.37566in;height:1.375in"
-alt="Interfaz de usuario gráfica, Texto, Aplicación, Chat o mensaje de texto El contenido generado por IA puede ser incorrecto." />
-<img src="./images/image53.png" style="width:1.37566in;height:1.375in"
-alt="Imagen que contiene exterior, botella, firmar, foto El contenido generado por IA puede ser incorrecto." />
+![alt text](image52.png)
+![alt text](image53.png)
