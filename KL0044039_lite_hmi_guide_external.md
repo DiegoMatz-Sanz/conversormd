@@ -82,7 +82,7 @@ Maxwell Lite has 5 keys, numbered from 1 to 5 in the image below.
 Depending on whether a simple button press or a long-press, different
 functions will be triggered, according to the table below.
 
-[alt text](conversormd/images/image1.png)
+[alt text](image1.png)
 
 > style="width:3.73819in;height:2.35652in" />
 
@@ -109,9 +109,7 @@ functions will be triggered, according to the table below.
 <tbody>
 <tr>
 <td style="text-align: center;">1</td>
-<td style="text-align: right;">Down <img src="./images/image2.png"
-style="width:0.51969in;height:0.3937in"
-alt="Icono El contenido generado por IA puede ser incorrecto." /></td>
+<td style="text-align: right;">Down </td> ![alt text](image2-3.png)
 <td style="text-align: center;">Decrease Setpoint</td>
 <td style="text-align: center;"><img src="./images/image1.png"
 style="width:0.50746in;height:0.62986in" /></td>
@@ -167,8 +165,8 @@ As for the Defog routine, this mode is intended to remove fog or
 condensation from the windshield and windows, improving visibility for
 the driver.
 
-When activated (long press on ![alt text](image1.png) button while staying in CBN
-zone - indicated as “PSG” on the screen ![alt text](image8.jpeg)), the system performs the
+When activated (long press on ![alt text](image1-2.png) button while staying in CBN
+zone - indicated as “PSG” on the screen ![alt text](images/image8.jpeg)), the system performs the
 following actions:
 
 - If the **compressor** is turned **ON**, the driver’s cabin’s solenoid
@@ -193,8 +191,8 @@ In the case of the Reheat routine, this mode is used mainly for the
 passenger zones, to reduce humidity without significant changes in
 temperature.
 
-When activated (long press on ![alt text](image1-1.png) button while staying in PSG
-zone - indicated as “PSG” on the screen ![alt text](image9.jpeg):
+When activated (long press on ![alt text](image1.png) button while staying in PSG
+zone - indicated as “PSG” on the screen ![alt text](image9-1.jpeg):
 
 - Both **cooling** (compressor and condenser fan) and **heating** (hot
   water valve) circuits are enabled simultaneously.
@@ -225,7 +223,7 @@ following message:
 
 ## LEDs
 
-![alt text](image1-2.png)
+![alt text](image1-1.png)
 
 | **Number** | **Meaning** |
 |:--:|----|
@@ -250,7 +248,7 @@ If the ventilation mode selected is **AUTO**, the display will indicate
 ![alt text](image13.png)
 
 If the ventilation mode selected is **MANUAL**, the display will turn
-off ![alt text](image13.png)
+off ![alt text](image13-1.png)
 
 in the location shown in the figure below:
 
